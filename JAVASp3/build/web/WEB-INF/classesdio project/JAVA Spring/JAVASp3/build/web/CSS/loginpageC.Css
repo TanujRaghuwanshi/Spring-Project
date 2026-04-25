@@ -1,0 +1,276 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(resized_image_1920x1080.jpg);
+    width: 100vw;
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+
+.loginpage{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border-radius: 30px;
+    background-color: rgba(223, 146, 146, 0.279);
+    width: 50%;
+    height: 60%;
+    backdrop-filter: blur(2px);
+}
+
+.details{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.details2{
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+}
+
+h1{
+
+    font-size: 80px;
+    font-family: monospace;
+  
+}
+
+input[type="text"],input[type="password"]{
+  
+    padding: 15px;
+    border-radius: 20px;
+    font-size: 20px;
+}
+
+input[type="checkbox"]{
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+button{
+    cursor: pointer;
+    padding: 20px 40px;
+    border: none;
+    border-radius: 20px;
+    font-size: 25px;
+    background: radial-gradient(rgb(255, 192, 203),rgb(255, 255, 255));
+}
+
+p{
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+button:hover{
+    border: solid 2px black;
+    scale: 0.8;
+    transition: 0.3s all;
+}
+
+        
+@media screen and (min-width :320px) and (max-width : 480px) {
+    .container {
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+    background-position: center;
+}
+
+.loginpage {
+    gap: 20px;
+    width: 70%;
+    height: 50%;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+.details {
+    width: 90%;
+    gap: 10px;
+}
+
+input[type="text"], input[type="password"] {
+    padding: 6px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.details2 {
+    width: 90%;
+    justify-content: space-between;
+    font-size: 12px;
+}
+
+button {
+    padding: 6px 15px;
+    border-radius: 15px;
+    font-size: 25px;
+}
+
+
+}
+
+     
+@media screen and (min-width :481px) and (max-width : 768px) {
+    .container {
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+    background-position: center;
+}
+
+.loginpage {     
+    gap: 20px;     
+    width: 75%;     
+    height: 58%; 
+}
+
+h1 {
+    font-size: 50px;
+}
+
+.details {
+    width: 71%;
+    gap: 10px;
+}
+
+input[type="text"], input[type="password"] {
+    padding: 6px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.details2 {   
+    width: 70%;  
+    justify-content: space-between;     
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 24px;
+    border-radius: 15px;
+    font-size: 25px;
+}
+
+}
+
+
+@media screen and (min-width :769px) and (max-width : 1024px) {
+
+
+.container {
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+    background-position: center;
+}
+
+.loginpage {
+    gap: 20px;
+    width: 77%;
+    height: 70%;
+}
+
+h1 {
+    font-size: 58px;
+}
+
+.details {
+    width: 62%;
+    gap: 10px;
+}
+
+input[type="text"], input[type="password"] {
+    padding: 17px;
+    border-radius: 15px;
+    font-size: 16px;
+    }
+
+.details2 {
+    width: 62%;
+    justify-content: space-between;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 24px;
+    border-radius: 15px;
+    font-size: 42px;
+}
+
+}
+
+
+   
+@media screen and (min-width :1025px) and (max-width : 1440px) {
+.container {
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+    background-position: center;
+}
+
+.loginpage {
+    gap: 20px;
+    width: 52%;
+    height: 64%;
+}
+
+h1 {
+    font-size: 90px;
+}
+
+.details {
+    width: 66%;
+    gap: 21px;
+}
+
+input[type="text"], input[type="password"] {
+    padding: 20px;
+    border-radius: 27px;
+    font-size: 22px;
+}
+
+.details2 {
+    width: 67%;
+    justify-content: space-between;
+    font-size: 27px;
+}
+
+input[type="checkbox"] {
+    width: 36px;
+    height: 30px;
+    cursor: pointer;
+}
+
+button {
+    padding: 10px 24px;
+    border-radius: 15px;
+    font-size: 65px;
+}
+
+}
+
+
+
+

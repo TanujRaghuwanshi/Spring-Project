@@ -1,0 +1,12 @@
+/* learning.css - Style for Learning Cart */
+.cart-content {
+    background: #e3f2fd;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px auto;
+    width: 80%;
+    box-shadow: 0 2px 8px #90caf9;
+}
+h2 {
+    color: #1976d2;
+}

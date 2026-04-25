@@ -1,0 +1,12 @@
+/* gaming.css - Style for Gaming Cart */
+.cart-content {
+    background: #f3e5f5;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px auto;
+    width: 80%;
+    box-shadow: 0 2px 8px #ce93d8;
+}
+h2 {
+    color: #8e24aa;
+}

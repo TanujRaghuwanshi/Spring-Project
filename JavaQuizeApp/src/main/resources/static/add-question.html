@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Add a new question to the JavaQuizeApp question bank.">
+    <title>Add Question — JavaQuizeApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand">JavaQuizeApp</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="questions.html">Questions</a>
+            <a href="add-question.html" class="active">Add Question</a>
+            <a href="create-quiz.html">Create Quiz</a>
+            <a href="take-quiz.html">Take Quiz</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="glass-card">
+            <h2 class="page-title">➕ Add a New Question</h2>
+
+            <div id="alert" class="alert"></div>
+
+            <form onsubmit="submitQuestionForm(event)">
+                <div class="form-group">
+                    <label>Question Title</label>
+                    <input type="text" name="question_title" class="form-control" placeholder="e.g. What does JVM stand for?" required>
+                </div>
+
+                <div class="options-grid">
+                    <div class="form-group">
+                        <label>Option A</label>
+                        <input type="text" name="option1" class="form-control" placeholder="First option" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Option B</label>
+                        <input type="text" name="option2" class="form-control" placeholder="Second option" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Option C</label>
+                        <input type="text" name="option3" class="form-control" placeholder="Third option" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Option D</label>
+                        <input type="text" name="option4" class="form-control" placeholder="Fourth option" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Right Answer <span style="font-weight:400;text-transform:none;letter-spacing:0;">(must exactly match one option)</span></label>
+                    <input type="text" name="right_answer" class="form-control" placeholder="Type the correct option exactly" required>
+                </div>
+
+                <div class="options-grid">
+                    <div class="form-group">
+                        <label>Difficulty Level</label>
+                        <select name="difficulty_level" class="form-control" required>
+                            <option value="Easy">Easy</option>
+                            <option value="Medium" selected>Medium</option>
+                            <option value="Hard">Hard</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Category</label>
+                        <input type="text" name="category" class="form-control" placeholder="e.g. Java, Spring, OOP" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn" style="width: 100%; margin-top: 0.5rem;">💾 Save Question</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 JavaQuizeApp &mdash; Built with Spring Boot
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

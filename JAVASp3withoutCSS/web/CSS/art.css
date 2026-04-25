@@ -1,0 +1,12 @@
+/* art.css - Style for Art Cart */
+.cart-content {
+    background: #fce4ec;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px auto;
+    width: 80%;
+    box-shadow: 0 2px 8px #f06292;
+}
+h2 {
+    color: #ad1457;
+}

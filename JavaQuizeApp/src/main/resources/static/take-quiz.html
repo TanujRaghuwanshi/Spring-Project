@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Take a quiz and test your Java knowledge with JavaQuizeApp.">
+    <title>Take Quiz — JavaQuizeApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand">JavaQuizeApp</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="questions.html">Questions</a>
+            <a href="add-question.html">Add Question</a>
+            <a href="create-quiz.html">Create Quiz</a>
+            <a href="take-quiz.html" class="active">Take Quiz</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="glass-card">
+            <h2 class="page-title">🎯 Take a Quiz</h2>
+
+            <div id="alert" class="alert"></div>
+
+            <!-- Load Quiz -->
+            <form onsubmit="loadQuizToTake(event)" style="display: flex; gap: 0.75rem; margin-bottom: 2rem;">
+                <input type="number" id="quizIdInput" class="form-control"
+                       placeholder="Enter Quiz ID (e.g., 1)" required style="flex: 1;">
+                <button type="submit" class="btn">Load Quiz</button>
+            </form>
+
+            <!-- Quiz Questions -->
+            <div id="quizFormSection" style="display: none;">
+                <form id="takeQuizForm" onsubmit="submitQuizResponses(event)">
+                    <div class="item-list" id="takeQuizQuestionsList"></div>
+                    <div style="margin-top: 2rem;">
+                        <button type="submit" class="btn" style="width: 100%;">✅ Submit Answers</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Result -->
+            <div id="resultSection" style="display: none;">
+                <div class="result-box">
+                    <h3>🎉 Quiz Complete!</h3>
+                    <div class="score-display" id="scoreDisplay">0</div>
+                    <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Great effort! Keep practising to improve your score.</p>
+                    <a href="take-quiz.html" class="btn">🔄 Take Another Quiz</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 JavaQuizeApp &mdash; Built with Spring Boot
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

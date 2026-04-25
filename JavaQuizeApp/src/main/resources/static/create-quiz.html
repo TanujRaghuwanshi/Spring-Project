@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Generate a new quiz from your JavaQuizeApp question bank.">
+    <title>Create Quiz — JavaQuizeApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand">JavaQuizeApp</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="questions.html">Questions</a>
+            <a href="add-question.html">Add Question</a>
+            <a href="create-quiz.html" class="active">Create Quiz</a>
+            <a href="take-quiz.html">Take Quiz</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="glass-card">
+            <h2 class="page-title">🛠️ Generate New Quiz</h2>
+
+            <div id="alert" class="alert"></div>
+
+            <form onsubmit="createQuiz(event)">
+                <div class="form-group">
+                    <label>Quiz Title</label>
+                    <input type="text" name="title" class="form-control" placeholder="E.g., Core Java Quiz #1" required>
+                </div>
+
+                <div class="options-grid">
+                    <div class="form-group">
+                        <label>Category</label>
+                        <input type="text" name="category" class="form-control" placeholder="E.g., Java, Spring" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Number of Questions</label>
+                        <input type="number" name="numQ" class="form-control" min="1" max="50" placeholder="E.g., 10" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn" style="width: 100%; margin-top: 0.5rem;">⚡ Generate Quiz</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 JavaQuizeApp &mdash; Built with Spring Boot
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

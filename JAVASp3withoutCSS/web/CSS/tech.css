@@ -1,0 +1,12 @@
+/* tech.css - Style for Tech Cart */
+.cart-content {
+    background: #e0f2f1;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px auto;
+    width: 80%;
+    box-shadow: 0 2px 8px #4dd0e1;
+}
+h2 {
+    color: #00838f;
+}
